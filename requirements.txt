@@ -1,0 +1,8 @@
+# CAFE Maneuvers — Python Dependencies
+# Authors: Hamza Irshad, Wassi Haider Kabir, Ashraf Fatima
+# Install with: pip install -r requirements.txt
+
+ray[rllib]==2.22.0
+numpy==1.26.4
+smarts[camera-obs,sumo,test,examples,envision]
+termcolor==2.4.0
